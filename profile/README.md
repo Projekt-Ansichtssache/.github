@@ -1,21 +1,36 @@
 # Projekt Ansichtssache
 
-Making the web more accessible.
+**Projekt Ansichtssache** is a student project focused on digital accessibility. Our goal is to make the web more inclusive through simple, accessible, and easy-to-use tools.
 
-Projekt Ansichtssache is a student project focused on digital accessibility. Our goal is to make the web more inclusive through simple, accessible and easy-to-use tools.
+We develop open-source solutions to improve digital experiences and make the internet more accessible for everyone.
 
-## Projects
+### Our Mission
 
-- Accessibility Widget: [GitHub](https://github.com/Projekt-Ansichtssache/accessibility-widget)
-- Accessibility Widget Preview: [Preview Website](https://projekt-ansichtssache.github.io/accessibility-widget-preview/), [GitHub](https://github.com/Projekt-Ansichtssache/accessibility-widget-preview)
-- Accessibility Widget Extension: [GitHub](https://github.com/Projekt-Ansichtssache/accessibility-widget-extension), [Chrome Web Store](https://chromewebstore.google.com/detail/kffkafdmlcmmiefggbniofjmlkoiplkm?utm_source=item-share-cb), [Firefox Browser Add-Ons](https://addons.mozilla.org/de/firefox/addon/accessibility-widget-by-p-a/)
-- Projekt Ansichtssache Website: [Website](https://projekt-ansichtssache.github.io), [GitHub](https://github.com/Projekt-Ansichtssache/Projekt-Ansichtssache.github.io)
+Making digital accessibility easier, more approachable, and available to everyone.
 
-## Development
+### Development
 
-Projekt Ansichtssache is developed by students of Gymnasium Oesede.
+Our development is organized in a central **monorepo**, where our projects and related components are maintained together.
 
-Source code is available on GitHub.
+The main repository is [`accessibility-widget`](https://github.com/Projekt-Ansichtssache/accessibility-widget).
+
+Its structure includes:
+
+- **`src/`** – The TypeScript source code of the accessibility widget, including its core logic, features, user interface, styles, and translations.
+- **`extension/`** – The browser extension for Chrome and Firefox, built around the same widget.
+- **`docs/`** – Project documentation.
+- **`tests/`** – Automated tests.
+- **Build tools** – Scripts and configuration for development and building.
+
+We use **TypeScript, Node.js, npm, and esbuild** for development and builds. This allows us to maintain the widget and its browser extension together while keeping the codebase modular.
+
+### Links
+
+- **Documentation:** https://projekt-ansichtssache.vercel.app/
+- **Preview:** https://projekt-ansichtssache.vercel.app/preview/index.html
+- **npm package:** https://www.npmjs.com/package/@projekt-ansichtssache/accessibility-widget
+- **Chrome Web Store:** https://chromewebstore.google.com/detail/kffkafdmlcmmiefggbniofjmlkoiplkm
+- **Mozilla Add-ons:** https://addons.mozilla.org/de/firefox/addon/accessibility-widget-by-p-a/
 
 ---
 
